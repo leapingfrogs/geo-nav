@@ -1,0 +1,14 @@
+[package]
+name = "geo-nav"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+description = "Dependency-free geographic primitives: haversine distance, bearings, heading interpolation, and route-type detection."
+license = "MIT OR Apache-2.0"
+readme = "README.md"
+repository = "https://github.com/leapingfrogs/geo-nav"
+homepage = "https://github.com/leapingfrogs/geo-nav"
+documentation = "https://docs.rs/geo-nav"
+authors = ["Ian Davies"]
+keywords = ["geo", "gps", "haversine", "bearing", "routing"]
+categories = ["science::geo", "mathematics", "algorithms"]

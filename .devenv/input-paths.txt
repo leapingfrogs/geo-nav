@@ -1,0 +1,3 @@
+/home/idavies/GitHub/geo-nav/.devenv/bootstrap/bootstrapLib.nix
+/home/idavies/GitHub/geo-nav/.devenv/bootstrap/default.nix
+/home/idavies/GitHub/geo-nav/.env
